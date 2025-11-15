@@ -1,0 +1,138 @@
+.resource-table-container {
+  overflow-x: auto;
+}
+
+.resource-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.resource-table thead {
+  background: var(--color-gray-50);
+  border-bottom: 2px solid var(--color-gray-200);
+}
+
+.resource-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--color-gray-700);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.resource-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-gray-200);
+  font-size: 14px;
+  color: var(--color-gray-900);
+}
+
+.resource-table tbody tr:hover {
+  background: var(--color-gray-50);
+}
+
+.resource-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.resource-type-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.resource-type-badge.ec2 {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.resource-type-badge.vpc {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.resource-type-badge.subnet {
+  background: #fce7f3;
+  color: #be123c;
+}
+
+.resource-type-badge.security_group {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.resource-type-badge.rds {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.resource-type-badge.alb {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+.resource-id-cell {
+  font-family: 'Monaco', 'Consolas', monospace;
+  font-size: 12px;
+  color: var(--color-gray-600);
+}
+
+.resource-metadata {
+  font-size: 12px;
+  color: var(--color-gray-500);
+  margin-top: 4px;
+}
+
+.resource-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.resource-tag {
+  background: var(--color-gray-100);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  color: var(--color-gray-600);
+}
+
+.resource-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.resource-action-btn {
+  padding: 4px 8px;
+  border: 1px solid var(--color-gray-300);
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-size: 12px;
+}
+
+.resource-action-btn:hover {
+  background: var(--color-gray-50);
+  border-color: var(--color-gray-400);
+}
+
+@media (max-width: 768px) {
+  .resource-table {
+    font-size: 13px;
+  }
+  
+  .resource-table th,
+  .resource-table td {
+    padding: 10px 12px;
+  }
+}
