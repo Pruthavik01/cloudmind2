@@ -1,10 +1,15 @@
 # Dependencies
 node_modules/
 */node_modules/
+/.pnp
+.pnp.js
 
 # Environment variables
 .env
 .env.local
+.env.development.local
+.env.test.local
+.env.production.local
 .env.*.local
 
 # Build outputs
@@ -12,6 +17,8 @@ dist/
 build/
 */dist/
 */build/
+.next/
+out/
 
 # Logs
 logs/
@@ -24,27 +31,40 @@ lerna-debug.log*
 
 # OS files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+*~
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
 
 # Testing
 coverage/
 .nyc_output/
+*.lcov
 
 # Misc
 *.tgz
 .npm
 .eslintcache
 .cache/
+.parcel-cache/
 
 # Docker
 *.env.production
+docker-compose.override.yml
 
 # MongoDB
 data/
@@ -52,3 +72,9 @@ data/
 # Temporary files
 tmp/
 temp/
+*.tmp
+
+# Package manager lock files (keep one, comment out others)
+package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

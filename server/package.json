@@ -1,16 +1,37 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "directories": {
-    "test": "tests"
-  },
+  "description": "CloudMind backend server",
+  "type": "module",
+  "main": "src/index.js",
   "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch-logs": "^3.515.0",
+    "@aws-sdk/client-ec2": "^3.515.0",
+    "@aws-sdk/client-elastic-load-balancing-v2": "^3.931.0",
+    "@aws-sdk/client-lambda": "^3.515.0",
+    "@aws-sdk/client-rds": "^3.931.0",
+    "@aws-sdk/client-s3": "^3.515.0",
+    "@google/generative-ai": "^0.24.1",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "mongoose": "^8.0.0",
+    "socket.io": "^4.7.5",
+    "winston": "^3.10.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "license": "ISC"
 }
